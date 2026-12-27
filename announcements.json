@@ -1,0 +1,16 @@
+{
+  "latest_version_code": 6,
+  "latest_version_name": "2.3.0",
+  "update_title": "",
+  "update_message": "",
+  "update_url": "https://wa.me/967777097223",
+  "announcement": {
+    "id": 0,
+    "active": false,
+    "owner_only": true,
+    "title": "",
+    "message": "",
+    "action_label": "تواصل واتساب",
+    "action_url": "https://wa.me/967777097223"
+  }
+}
