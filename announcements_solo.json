@@ -5,8 +5,8 @@
   "update_message": "",
   "update_url": "https://wa.me/967777097223",
   "announcement": {
-    "id": 1,
-    "active": false,
+    "id": 2,
+    "active": true,
     "owner_only": true,
     "title": "جمعه",
     "message": "صباحكم",
