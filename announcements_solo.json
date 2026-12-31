@@ -5,12 +5,12 @@
   "update_message": "",
   "update_url": "https://wa.me/967777097223",
   "announcement": {
-    "id": 0,
+    "id": 1,
     "active": false,
     "owner_only": true,
-    "title": "",
-    "message": "",
-    "url": "",
+    "title": "جمعه",
+    "message": "صباحكم",
+    "url": "https://wa.me/967735806188?text=%D8%A7%D9%84%D9%88",
     "button_label": "التفاصيل"
   },
   "revoked_hardware_ids": [],
